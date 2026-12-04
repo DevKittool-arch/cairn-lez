@@ -1,0 +1,13 @@
+[package]
+name = "cairn-release-guest"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "RISC Zero guest: verifies a final LEZ burn and outputs the release journal (RFP-022 F.7)"
+
+[dependencies]
+cairn-crypto = { path = "../../lez-crypto" }
+serde = { version = "1", features = ["derive"] }
+sha3 = "0.10"
+
+[workspace]
