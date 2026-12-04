@@ -12,6 +12,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "cairn-attestor"
+version = "0.1.0"
+dependencies = [
+ "sha3",
+]
+
+[[package]]
 name = "cairn-bridge"
 version = "0.1.0"
 dependencies = [
