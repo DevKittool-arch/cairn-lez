@@ -1,0 +1,3 @@
+[workspace]
+members = ["lez-crypto", "lez-bridge"]
+resolver = "2"

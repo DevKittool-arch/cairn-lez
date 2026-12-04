@@ -1,0 +1,10 @@
+[package]
+name = "cairn-bridge"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Cairn LEZ bridge program logic: registry, claims, burns, nullifiers, caps, freeze (RFP-022). SDK-free core; LEZ bindings land in M3-M4."
+
+[dependencies]
+cairn-crypto = { path = "../lez-crypto" }
+sha3 = "0.10"
